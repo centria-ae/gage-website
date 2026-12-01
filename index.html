@@ -65,8 +65,12 @@ p { margin: 0; text-wrap: pretty; }
 
 /* Hero + conversation */
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(40px, 6vw, 88px); align-items: center; padding-block: clamp(40px, 7vw, 88px) clamp(72px, 9vw, 120px); }
-.kicker { display: inline-flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 500; color: var(--pine); background: var(--mint); padding: 7px 14px; border-radius: 999px; }
-.kicker::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--pine); }
+.kicker { display: inline-flex; align-items: center; gap: 9px; font-size: .86rem; font-weight: 500; color: var(--pine); background: var(--mint); padding: 8px 16px 8px 12px; border-radius: 999px; overflow: hidden; white-space: nowrap; transition: width .45s var(--ease); vertical-align: top; }
+.kicker::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--apricot); box-shadow: 0 0 0 0 rgba(238,138,91,.5); animation: pulse 2.6s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(238,138,91,.45); } 70%, 100% { box-shadow: 0 0 0 7px rgba(238,138,91,0); } }
+.kw { display: inline-block; transition: transform .45s var(--ease), opacity .3s var(--ease); }
+.kw.out { transform: translateY(-110%); opacity: 0; }
+.kw.pre { transform: translateY(110%); opacity: 0; transition: none; }
 .hero h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1.02; margin-top: 24px; }
 .hero h1 em { font-style: italic; color: var(--pine); background: linear-gradient(transparent 70%, var(--peach) 70% 94%, transparent 94%); padding: 0 .06em; }
 .hero .sub { margin-top: 24px; font-size: 1.14rem; color: var(--muted); max-width: 44ch; }
@@ -166,6 +170,10 @@ p { margin: 0; text-wrap: pretty; }
 .talk input:focus { outline: 2px solid var(--apricot); outline-offset: 2px; }
 .talk .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
 .talk .done { font-size: .92rem; color: rgba(251,247,242,.85); }
+.btn-wa { background: transparent; color: var(--bg); box-shadow: inset 0 0 0 1.5px rgba(251,247,242,.4); }
+.btn-wa:hover { box-shadow: inset 0 0 0 1.5px var(--bg); background: rgba(251,247,242,.06); }
+.or { display: flex; align-items: center; gap: 12px; font-size: .8rem; color: rgba(251,247,242,.55); margin: 2px 0; }
+.or::before, .or::after { content: ""; flex: 1; height: 1px; background: rgba(251,247,242,.18); }
 @media (max-width: 860px) { .talk { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 480px) { .talk .row { grid-template-columns: minmax(0, 1fr); } }
 
@@ -193,9 +201,9 @@ footer .logo { font-size: 1.35rem; }
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="kicker">Mortgage advice in the UAE</span>
+        <span class="kicker" id="kicker" aria-label="Mortgage advice in the UAE"><span class="kw" id="kw" aria-hidden="true">Mortgage advice in the UAE</span></span>
         <h1>Let's see where you <em>stand.</em></h1>
-        <p class="sub">Answer a few easy questions and we'll give you an honest first read on your home finance. Then, if you like, a real person takes it from there.</p>
+        <p class="sub">Answer a few easy questions and we'll give you an honest first read on your home finance. Then, when you're ready to move forward, our team will guide you from there.</p>
         <ul class="ticks">
           <li>About two minutes</li>
           <li>No documents</li>
@@ -233,7 +241,7 @@ footer .logo { font-size: 1.35rem; }
       <div class="rv">
         <h2>Then it's people, not portals.</h2>
         <p class="intro">You'll have one advisor from the first call until the keys are in your hand.</p>
-        <p class="note">25+ years in UAE home finance, across every major bank, conventional and Islamic.</p>
+        <p class="note">20+ years in UAE home finance, across every major bank, conventional and Islamic.</p>
       </div>
       <ol class="rv">
         <li><b>We call you</b><span>Within one working day, to talk it through.</span></li>
@@ -247,8 +255,8 @@ footer .logo { font-size: 1.35rem; }
     <div class="wrap">
       <div class="talk rv">
         <div>
-          <h2>Rather just talk?</h2>
-          <p class="intro">Leave your number and an advisor will call you within one working day.</p>
+          <h2>Rather connect directly?</h2>
+          <p class="intro">Leave your number or message us on WhatsApp, and we'll call you within one working day.</p>
         </div>
         <form id="talkForm">
           <div class="row">
@@ -256,6 +264,8 @@ footer .logo { font-size: 1.35rem; }
             <input id="tPhone" required type="tel" autocomplete="tel" placeholder="Mobile, e.g. +971…" aria-label="Mobile number">
           </div>
           <button class="btn btn-apricot" type="submit">Call me back</button>
+          <div class="or" aria-hidden="true"><span>or</span></div>
+          <a class="btn btn-wa" id="waLink" href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.5a7.5 7.5 0 0 0-6.5 11.2L2.5 17.5l3.9-1a7.5 7.5 0 1 0 3.6-14z"/><path d="M7.2 7.4c.2 1.9 1.6 3.9 3.6 4.9l1.2-1.1 1.6.8c-.2.9-1 1.5-1.9 1.4-2.8-.4-5.2-2.8-5.5-5.6 0-.9.6-1.6 1.4-1.8l.8 1.6z" fill="currentColor" stroke="none"/></svg>Message us on WhatsApp</a>
           <p class="done" id="talkDone" hidden>Thank you. We'll be in touch within one working day. <span class="demo">Demo</span></p>
         </form>
       </div>
@@ -483,6 +493,29 @@ footer .logo { font-size: 1.35rem; }
     var c = composer.querySelector('.chip, input'); if (c) setTimeout(function () { c.focus({ preventScroll: true }); }, 400);
   });
   start();
+
+  /* WhatsApp: replace with the real number (country code, no + or spaces) */
+  var WHATSAPP_NUMBER = '971500000000';
+  $('waLink').href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent('Hi Gage, I\u2019d like to talk about home finance.');
+
+  /* Rotating kicker */
+  (function () {
+    var lines = ['Mortgage advice in the UAE', 'Built around you, not a template', 'Every case looked at on its own', 'Quick answers, strong approval record'];
+    var k = $('kicker'), w = $('kw'), n = 0;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    k.style.width = k.offsetWidth + 'px';
+    setInterval(function () {
+      n = (n + 1) % lines.length;
+      w.classList.add('out');
+      setTimeout(function () {
+        var from = k.offsetWidth;
+        w.classList.remove('out'); w.classList.add('pre'); w.textContent = lines[n];
+        k.style.width = 'auto'; var to = k.offsetWidth; k.style.width = from + 'px';
+        void k.offsetWidth; k.style.width = to + 'px';
+        requestAnimationFrame(function () { requestAnimationFrame(function () { w.classList.remove('pre'); }); });
+      }, 320);
+    }, 3200);
+  })();
 
   /* Callback form (demo) */
   $('talkForm').addEventListener('submit', function (e) { e.preventDefault(); $('talkDone').hidden = false; });
