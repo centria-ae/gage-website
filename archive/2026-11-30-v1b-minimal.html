@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Gage Private: boutique mortgage advisory in the United Arab Emirates.">
+<meta name="theme-color" content="#14203A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2314203A'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23F4F2EE' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<title>Gage Private · Boutique mortgage advisory, UAE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500&display=swap">
+<style>
+:root {
+  --paper: #F6F5F2;
+  --card: #FFFFFF;
+  --ink: #141821;
+  --muted: #646A76;
+  --faint: #9AA0AA;
+  --line: #E2E0DA;
+  --navy: #14203A;
+  --navy-2: #0F1830;
+  --on-navy: #F4F2EE;
+  --on-navy-muted: #A3AABA;
+  --navy-line: rgba(244,242,238,.12);
+  --accent: #9C5A2E;
+  --accent-hover: #844A24;
+  --accent-soft: #D9A07A;
+  --f-display: "Marcellus", Georgia, serif;
+  --f-body: "Inter", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --ease: cubic-bezier(.2,.7,.2,1);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.65 var(--f-body); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+body.locked { overflow: hidden; }
+a { color: inherit; }
+::selection { background: var(--accent); color: #fff; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 400; margin: 0; text-wrap: balance; letter-spacing: -.005em; }
+p { margin: 0; text-wrap: pretty; }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+.wrap { max-width: 1120px; margin: 0 auto; padding-inline: max(24px, env(safe-area-inset-left, 0px)) max(24px, env(safe-area-inset-right, 0px)); }
+.eyebrow { font-size: .72rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); }
+.dark { background: var(--navy); color: var(--on-navy); }
+.dark .eyebrow { color: var(--accent-soft); }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 500 .92rem/1 var(--f-body); letter-spacing: .01em; padding: 16px 24px; border-radius: 999px; text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease); white-space: nowrap; }
+.btn .arr { transition: transform .25s var(--ease); }
+.btn:hover .arr { transform: translateX(3px); }
+.btn-accent { background: var(--accent); color: #fff; }
+.btn-accent:hover { background: var(--accent-hover); }
+.btn-line { border-color: rgba(244,242,238,.32); color: var(--on-navy); background: transparent; }
+.btn-line:hover { border-color: var(--on-navy); }
+.btn-ink { background: var(--navy); color: var(--on-navy); }
+.btn-ink:hover { background: var(--navy-2); }
+.link { font-weight: 500; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+
+/* Header */
+.top { position: sticky; top: 0; z-index: 20; background: rgba(20,32,58,.92); -webkit-backdrop-filter: saturate(140%) blur(12px); backdrop-filter: saturate(140%) blur(12px); color: var(--on-navy); padding-top: env(safe-area-inset-top, 0px); }
+.top .wrap { display: flex; align-items: center; gap: 40px; height: 72px; }
+.wordmark { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; color: var(--on-navy); white-space: nowrap; }
+.wordmark b { font-family: var(--f-display); font-weight: 400; font-size: 1.3rem; letter-spacing: .34em; margin-right: -.34em; }
+.wordmark i { width: 1px; height: 13px; background: var(--on-navy-muted); opacity: .6; }
+.wordmark small { font-size: .6rem; font-weight: 500; letter-spacing: .4em; color: var(--on-navy-muted); }
+.nav { display: flex; gap: 32px; margin-left: auto; font-size: .88rem; }
+.nav a { text-decoration: none; color: var(--on-navy-muted); transition: color .2s; }
+.nav a:hover { color: var(--on-navy); }
+.top .btn { padding: 11px 18px; font-size: .84rem; }
+@media (max-width: 880px) { .nav { display: none; } .top .btn { margin-left: auto; } }
+@media (max-width: 420px) { .wordmark i, .wordmark small { display: none; } }
+
+/* Hero */
+.hero .wrap { padding-block: clamp(88px, 14vw, 168px) clamp(64px, 9vw, 104px); }
+.hero h1 { font-size: clamp(2.9rem, 7.4vw, 5.6rem); line-height: 1; margin-top: 28px; max-width: 12ch; }
+.hero h1 em { font-style: normal; color: var(--accent-soft); }
+.hero .lede { margin-top: 32px; font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.6; max-width: 52ch; color: var(--on-navy-muted); }
+.hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 44px; }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: clamp(72px, 10vw, 120px); border-top: 1px solid var(--navy-line); }
+.facts div { padding: 28px 24px 0 0; display: grid; gap: 6px; }
+.facts div + div { padding-left: 28px; border-left: 1px solid var(--navy-line); }
+.facts b { font-family: var(--f-display); font-weight: 400; font-size: 2.2rem; line-height: 1.1; }
+.facts span { font-size: .9rem; color: var(--on-navy-muted); }
+@media (max-width: 640px) {
+  .facts { grid-template-columns: minmax(0, 1fr); }
+  .facts div, .facts div + div { padding: 20px 0; border-left: 0; display: flex; align-items: baseline; gap: 16px; }
+  .facts div + div { border-top: 1px solid var(--navy-line); }
+  .facts b { font-size: 1.7rem; min-width: 64px; }
+}
+
+/* Sections */
+.blk { padding-block: clamp(88px, 12vw, 144px); }
+.head { display: grid; gap: 20px; max-width: 680px; margin-bottom: clamp(48px, 6vw, 72px); }
+.head h2 { font-size: clamp(2.1rem, 4.6vw, 3.25rem); line-height: 1.08; }
+.head p { font-size: 1.06rem; color: var(--muted); max-width: 56ch; }
+.dark .head p { color: var(--on-navy-muted); }
+
+/* Why: two-column contrast */
+.contrast { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+.col { border-radius: 16px; padding: clamp(28px, 4vw, 44px); }
+.col h3 { font-family: var(--f-body); font-size: .72rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; margin-bottom: 8px; }
+.col ul { list-style: none; margin: 0; padding: 0; }
+.col li { padding: 18px 0; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
+.col li:last-child { border-bottom: 0; padding-bottom: 0; }
+.col li small { font-size: .74rem; letter-spacing: .04em; color: var(--faint); }
+.col.them { border: 1px solid var(--line); color: var(--muted); }
+.col.them h3 { color: var(--faint); }
+.col.us { background: var(--navy); color: var(--on-navy); }
+.col.us h3 { color: var(--accent-soft); }
+.col.us li { border-color: var(--navy-line); }
+.col.us li small { color: var(--on-navy-muted); }
+@media (max-width: 760px) { .contrast { grid-template-columns: minmax(0, 1fr); } }
+
+/* Who we advise */
+.who { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 48px; border-top: 1px solid var(--line); }
+.who article { padding: 36px 0 40px; border-bottom: 1px solid var(--line); display: grid; gap: 12px; align-content: start; }
+.who h3 { font-size: 1.45rem; line-height: 1.2; }
+.who p { font-size: .95rem; color: var(--muted); }
+.who .note { font-size: .84rem; color: var(--ink); padding-left: 14px; border-left: 2px solid var(--accent); margin-top: 6px; }
+@media (max-width: 900px) { .who { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .who { grid-template-columns: minmax(0, 1fr); } .who article { padding: 28px 0 32px; } }
+
+.cta-band { margin-top: clamp(56px, 7vw, 88px); border-radius: 20px; padding: clamp(32px, 5vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; }
+.cta-band h3 { font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.15; }
+.cta-band p { margin-top: 10px; color: var(--on-navy-muted); max-width: 48ch; }
+
+/* Process */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 48px; row-gap: 56px; }
+.steps li { display: grid; gap: 12px; align-content: start; padding-top: 24px; border-top: 1px solid var(--navy-line); }
+.steps .n { font-size: .78rem; font-weight: 500; letter-spacing: .12em; color: var(--accent-soft); font-variant-numeric: tabular-nums; }
+.steps h3 { font-size: 1.4rem; }
+.steps p { font-size: .94rem; color: var(--on-navy-muted); }
+.steps .you { font-size: .84rem; color: var(--on-navy); margin-top: 4px; }
+.steps .you::before { content: "Your part · "; color: var(--on-navy-muted); }
+@media (max-width: 900px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .steps { grid-template-columns: minmax(0, 1fr); row-gap: 36px; } }
+
+/* Consult */
+.consult .wrap { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(40px, 7vw, 96px); align-items: start; }
+.consult .head { margin-bottom: 0; }
+.consult .office { margin-top: 32px; font-size: .9rem; color: var(--muted); }
+.form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: clamp(24px, 4vw, 40px); }
+.form .full { grid-column: 1 / -1; }
+.field { display: grid; gap: 8px; min-width: 0; }
+.field label { font-size: .8rem; font-weight: 500; color: var(--muted); }
+.field input, .field select, .field textarea { font: 1rem var(--f-body); color: var(--ink); background: var(--paper); border: 1px solid transparent; border-radius: 10px; padding: 13px 14px; width: 100%; transition: border-color .2s, background .2s; -webkit-appearance: none; appearance: none; }
+.field select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23646A76' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 38px; }
+.field textarea { min-height: 104px; resize: vertical; }
+.field input::placeholder, .field textarea::placeholder { color: var(--faint); }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); background: var(--card); }
+.form .btn { width: 100%; }
+.done { font-size: .92rem; color: var(--muted); text-align: center; }
+.tag { display: inline-block; font-size: .66rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; background: #F3E6DC; color: var(--accent); vertical-align: middle; margin-left: 6px; }
+@media (max-width: 860px) { .consult .wrap { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { .form { grid-template-columns: minmax(0, 1fr); } }
+
+/* Footer */
+footer { background: var(--navy-2); color: var(--on-navy-muted); font-size: .84rem; }
+footer .wrap { padding-block: 44px; display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+footer nav a { text-decoration: none; transition: color .2s; }
+footer nav a:hover { color: var(--on-navy); }
+
+/* Eligibility dialog */
+.flow { position: fixed; inset: 0; z-index: 50; background: rgba(15,24,48,.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); display: grid; place-items: center; padding: 16px; animation: fade .25s var(--ease); }
+.panel { width: 100%; max-width: 560px; max-height: calc(100dvh - 32px); overflow: auto; background: var(--card); border-radius: 20px; box-shadow: 0 40px 100px -40px rgba(0,0,0,.55); animation: rise .35s var(--ease); }
+@keyframes fade { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+.panel-top { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px 0 32px; }
+.panel-top .t { font-size: .78rem; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.x { width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--paper); color: var(--muted); font: 1.2rem/1 var(--f-body); cursor: pointer; transition: background .2s, color .2s; }
+.x:hover { background: var(--line); color: var(--ink); }
+.prog { height: 2px; background: var(--line); margin: 16px 32px 0; border-radius: 2px; overflow: hidden; }
+.prog i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .4s var(--ease); }
+.stage { padding: 32px; display: grid; gap: 24px; }
+.stage h2 { font-size: clamp(1.55rem, 4vw, 2rem); line-height: 1.18; }
+.stage .hint { font-size: .92rem; color: var(--muted); margin-top: -12px; }
+.opts { display: grid; gap: 10px; }
+.opt { text-align: left; display: grid; gap: 2px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); font: inherit; cursor: pointer; transition: border-color .2s, background .2s; }
+.opt b { font-weight: 500; }
+.opt small { color: var(--muted); font-size: .86rem; }
+.opt:hover { border-color: var(--ink); }
+.opt.sel { border-color: var(--accent); background: #FBF6F2; }
+.amount { display: flex; align-items: baseline; gap: 10px; border-bottom: 1px solid var(--line); padding: 6px 0 10px; transition: border-color .2s; }
+.amount:focus-within { border-color: var(--accent); }
+.amount span { font-size: .9rem; font-weight: 500; color: var(--muted); }
+.amount input { flex: 1; min-width: 0; border: 0; background: transparent; font: 400 2rem var(--f-body); color: var(--ink); padding: 0; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.amount input:focus { outline: none; }
+.amount input::placeholder { color: var(--line); }
+.navrow { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.back { background: none; border: 0; color: var(--muted); font: 500 .9rem var(--f-body); cursor: pointer; padding: 8px 0; }
+.back:hover { color: var(--ink); }
+.err { color: #A3402A; font-size: .88rem; margin-top: -12px; }
+.figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.figs div { background: var(--paper); border-radius: 12px; padding: 16px; display: grid; gap: 4px; min-width: 0; }
+.figs small { font-size: .74rem; color: var(--muted); }
+.figs b { font-weight: 500; font-size: 1.15rem; font-variant-numeric: tabular-nums; white-space: nowrap; letter-spacing: -.01em; }
+.figs b i { font-style: normal; font-size: .7em; font-weight: 500; color: var(--muted); margin-right: 4px; letter-spacing: .02em; }
+.figs .key b i { color: var(--on-navy-muted); }
+.figs .key { background: var(--navy); color: var(--on-navy); }
+.figs .key small { color: var(--on-navy-muted); }
+.notes { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.notes li { font-size: .93rem; color: var(--ink); padding-left: 14px; border-left: 2px solid var(--accent); }
+.fine { font-size: .78rem; color: var(--faint); }
+.lead { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding-top: 24px; border-top: 1px solid var(--line); }
+.lead .full { grid-column: 1 / -1; }
+.lead p.full { font-weight: 500; }
+@media (max-width: 520px) { .figs, .lead { grid-template-columns: minmax(0, 1fr); } .figs { gap: 8px; } .figs div { display: flex; justify-content: space-between; align-items: baseline; padding: 14px 16px; } .stage { padding: 24px; } .panel-top { padding: 18px 18px 0 24px; } .prog { margin-inline: 24px; } }
+
+/* Gentle reveal */
+.rv { opacity: 0; transform: translateY(14px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+.rv.in { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="wordmark" href="#top" aria-label="Gage Private home"><b>GAGE</b><i></i><small>PRIVATE</small></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#why">Why a boutique</a>
+      <a href="#advise">Who we advise</a>
+      <a href="#process">How it works</a>
+      <a href="#consult">Contact</a>
+    </nav>
+    <button class="btn btn-accent" type="button" data-open-flow>Check eligibility</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero dark">
+    <div class="wrap">
+      <span class="eyebrow">Boutique mortgage advisory · UAE</span>
+      <h1>Our pledge is <em>in the name.</em></h1>
+      <p class="lede">We take on fewer cases so each one gets senior attention: read the way a bank's credit team will read it, placed with the bank that fits, and followed personally until your funds are released.</p>
+      <div class="ctas">
+        <button class="btn btn-accent" type="button" data-open-flow>Check your eligibility <span class="arr" aria-hidden="true">→</span></button>
+        <a class="btn btn-line" href="#consult">Book a consultation</a>
+      </div>
+      <div class="facts">
+        <div><b>25+</b><span>Years in UAE home finance</span></div>
+        <div><b>All</b><span>Major UAE banks, conventional and Islamic</span></div>
+        <div><b>1</b><span>Named advisor for every case</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="eyebrow">Why a boutique</span>
+        <h2 id="why-h">Fewer files. Each one read properly.</h2>
+        <p>Volume platforms submit to several banks and see who says yes. We prepare your case for the bank that fits before anything is sent, and stay with it to the end.</p>
+      </div>
+      <div class="contrast rv">
+        <div class="col them">
+          <h3>A volume platform</h3>
+          <ul>
+            <li><small>Application</small>Sent to several banks to see which one bites</li>
+            <li><small>Contact</small>A rotating team and a ticket number</li>
+            <li><small>Declines</small>Each one stays on your credit record</li>
+            <li><small>After approval</small>Valuation, offer and transfer are yours to manage</li>
+          </ul>
+        </div>
+        <div class="col us">
+          <h3>Gage Private</h3>
+          <ul>
+            <li><small>Application</small>Profiled first, then placed with the one bank that fits</li>
+            <li><small>Contact</small>One named advisor, on phone and WhatsApp</li>
+            <li><small>Declines</small>Avoided by matching you before you apply</li>
+            <li><small>After approval</small>We see valuation, offer, transfer and release through with you</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="advise" aria-labelledby="advise-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="eyebrow">Who we advise</span>
+        <h2 id="advise-h">Every buyer arrives with a different file.</h2>
+        <p>Banks set different rules for residents, nationals, the self-employed and buyers abroad. Knowing which apply to you, and which banks bend on them, is most of the work.</p>
+      </div>
+      <div class="who rv">
+        <article>
+          <h3>Expatriate buyers</h3>
+          <p>Your first UAE home, or your next. We find the bank that values your employer and salary properly.</p>
+          <p class="note">First home up to AED 5m: up to 80% financed.</p>
+        </article>
+        <article>
+          <h3>UAE nationals</h3>
+          <p>A discreet service that knows the higher limits for nationals and how bank finance works alongside housing programmes.</p>
+          <p class="note">First home up to AED 5m: up to 85% financed.</p>
+        </article>
+        <article>
+          <h3>Self-employed</h3>
+          <p>Banks read business income very differently. We present your accounts the way the right bank wants to see them.</p>
+          <p class="note">Most banks look for two years of trading history.</p>
+        </article>
+        <article>
+          <h3>Investors and buyers abroad</h3>
+          <p>Second homes, portfolios and purchases from overseas, where fewer banks lend and knowing their appetite matters most.</p>
+          <p class="note">Usually 50% to 60% financed.</p>
+        </article>
+        <article>
+          <h3>Refinance and buyouts</h3>
+          <p>A better rate, equity release or a transfer from another bank. We check the numbers honestly before recommending a move.</p>
+          <p class="note">Early settlement capped at 1% or AED 10,000.</p>
+        </article>
+        <article>
+          <h3>Islamic home finance</h3>
+          <p>Ijara and Murabaha offers compared across Islamic banks and windows, with profit rate and ownership terms explained plainly.</p>
+          <p class="note">Same finance limits, different contract structures.</p>
+        </article>
+      </div>
+
+      <div class="cta-band dark rv">
+        <div>
+          <h3>Know where you stand in three minutes.</h3>
+          <p>Seven short questions for an indicative finance amount, down payment and monthly payment. No documents needed.</p>
+        </div>
+        <button class="btn btn-accent" type="button" data-open-flow>Start the check <span class="arr" aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk dark" id="process" aria-labelledby="process-h">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="eyebrow">How it works</span>
+        <h2 id="process-h">From first call to finance release.</h2>
+        <p>Six stages, one advisor. At every stage you know what we are doing, what we need from you, and when you will next hear from us.</p>
+      </div>
+      <ol class="steps rv">
+        <li><span class="n">01</span><h3>Consultation</h3><p>A private conversation about your plans, income and timing. You leave knowing what is realistic.</p><span class="you">A 30-minute call</span></li>
+        <li><span class="n">02</span><h3>Case profiling</h3><p>We read your file the way a credit team will, and fix the gaps before they become declines.</p><span class="you">Share documents once</span></li>
+        <li><span class="n">03</span><h3>Bank matching</h3><p>A shortlist of banks whose criteria fit you, with rates, fees and terms side by side.</p><span class="you">Choose your offer</span></li>
+        <li><span class="n">04</span><h3>Submission</h3><p>A complete, bank-tailored application. We handle every follow-up question.</p><span class="you">Sign the forms</span></li>
+        <li><span class="n">05</span><h3>Approval and valuation</h3><p>We coordinate the bank, the valuer and any conditions so nothing stalls.</p><span class="you">Give the valuer access</span></li>
+        <li><span class="n">06</span><h3>Offer and release</h3><p>Final offer, transfer at the trustee's office and disbursement. Then the keys are yours.</p><span class="you">Sign at transfer</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="blk consult" id="consult" aria-labelledby="consult-h">
+    <div class="wrap">
+      <div class="rv">
+        <div class="head">
+          <span class="eyebrow">Private consultation</span>
+          <h2 id="consult-h">Start with a conversation.</h2>
+          <p>Tell us about your plans and an advisor will call you within one working day. Agents and banks, this is your door too.</p>
+        </div>
+        <p class="office">Dubai, United Arab Emirates</p>
+      </div>
+      <form class="form rv" id="consultForm" aria-label="Request a consultation">
+        <div class="field"><label for="cName">Full name</label><input id="cName" required autocomplete="name"></div>
+        <div class="field"><label for="cPhone">Mobile</label><input id="cPhone" type="tel" autocomplete="tel" placeholder="+971"></div>
+        <div class="field full"><label for="cWho">I am</label>
+          <select id="cWho"><option>Buying a home</option><option>Refinancing</option><option>An investor</option><option>A real estate agent</option><option>From a bank</option></select></div>
+        <div class="field full"><label for="cNote">Anything we should know <span style="color:var(--faint);font-weight:400">(optional)</span></label><textarea id="cNote" placeholder="Your timing, the property, how you are paid…"></textarea></div>
+        <div class="full"><button class="btn btn-accent" type="submit">Request my consultation <span class="arr" aria-hidden="true">→</span></button></div>
+        <p class="done full" id="consultDone" hidden>Thank you. Your advisor will call within one working day. <span class="tag">Demo</span></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="wordmark" href="#top" aria-label="Gage Private home"><b>GAGE</b><i></i><small>PRIVATE</small></a>
+    <nav aria-label="Footer">
+      <a href="#why">Why a boutique</a><a href="#advise">Who we advise</a><a href="#process">How it works</a><a href="#consult">Contact</a>
+    </nav>
+    <span>© 2026 Gage Private</span>
+  </div>
+</footer>
+
+<div class="flow" id="flow" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="flowTitle">
+    <div class="panel-top"><span class="t" id="flowStep">Eligibility check</span><button class="x" type="button" id="flowClose" aria-label="Close">×</button></div>
+    <div class="prog"><i id="flowProg"></i></div>
+    <div class="stage" id="flowStage"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* Reveal on scroll */
+  var rv = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+    rv.forEach(function (el) { io.observe(el); });
+  } else rv.forEach(function (el) { el.classList.add('in'); });
+
+  /* Consultation form (demo: nothing is sent) */
+  $('consultForm').addEventListener('submit', function (e) { e.preventDefault(); $('consultDone').hidden = false; });
+
+  /* Eligibility flow */
+  var A = {};
+  var STEPS = [
+    { key: 'res', type: 'choice', q: 'Where are you based?', opts: [
+      ['expat', 'In the UAE, as a resident', 'Expatriate with a UAE residence visa'],
+      ['national', 'In the UAE, as a UAE national', 'Emirati citizen'],
+      ['nonres', 'Outside the UAE', 'Buying from abroad']] },
+    { key: 'pay', type: 'choice', q: 'How are you paid?', opts: [
+      ['salaried', 'Salaried', 'A monthly salary from an employer'],
+      ['self', 'Self-employed or business owner', 'Income from your own company or practice']] },
+    { key: 'first', type: 'choice', q: 'Is this your first home in the UAE?', opts: [
+      ['yes', 'Yes, my first property here', ''],
+      ['no', 'No, I already own property here', 'Including investment property']] },
+    { key: 'islamic', type: 'choice', q: 'Would you like Islamic home finance?', opts: [
+      ['yes', 'Yes, Sharia-compliant only', 'Ijara or Murabaha'],
+      ['open', 'Open to both', 'Show me the best fit either way'],
+      ['no', 'Conventional is fine', '']] },
+    { key: 'income', type: 'amount', q: 'What is your monthly income?', hint: 'Gross monthly salary, or average monthly income if self-employed. Include a partner if buying together.', ph: '45,000' },
+    { key: 'debts', type: 'amount', q: 'What do you pay each month on existing loans?', hint: 'Car, personal and other mortgage payments. Banks also count 5% of your total credit card limits. Enter 0 if none.', ph: '0', allowZero: true },
+    { key: 'price', type: 'amount', q: 'Roughly what price are you looking at?', hint: 'A rough figure is fine. You can refine it with your advisor.', ph: '3,000,000' }
+  ];
+  var idx = 0, stage = $('flowStage'), lastFocus = null;
+  var fmt = function (n) { return Math.max(0, Math.round(n)).toLocaleString('en-US'); };
+  var num = function (s) { var v = parseFloat(String(s).replace(/[^0-9.]/g, '')); return isFinite(v) ? v : NaN; };
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  function open() { lastFocus = document.activeElement; idx = 0; A = {}; $('flow').hidden = false; document.body.classList.add('locked'); render(); }
+  function close() { $('flow').hidden = true; document.body.classList.remove('locked'); if (lastFocus) lastFocus.focus(); }
+  document.querySelectorAll('[data-open-flow]').forEach(function (b) { b.addEventListener('click', open); });
+  $('flowClose').addEventListener('click', close);
+  $('flow').addEventListener('click', function (e) { if (e.target === $('flow')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('flow').hidden) close(); });
+
+  function setTop(label, pct) { $('flowStep').textContent = label; $('flowProg').style.width = pct + '%'; }
+
+  function render() {
+    if (idx >= STEPS.length) return result();
+    var s = STEPS[idx];
+    setTop((idx + 1) + ' of ' + STEPS.length, ((idx + 1) / (STEPS.length + 1)) * 100);
+    var h = '<h2 id="flowTitle">' + esc(s.q) + '</h2>';
+    if (s.hint) h += '<p class="hint">' + esc(s.hint) + '</p>';
+    if (s.type === 'choice') {
+      h += '<div class="opts">' + s.opts.map(function (o) {
+        return '<button type="button" class="opt' + (A[s.key] === o[0] ? ' sel' : '') + '" data-v="' + o[0] + '"><b>' + esc(o[1]) + '</b>' + (o[2] ? '<small>' + esc(o[2]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>';
+    } else {
+      var val = A[s.key] != null ? fmt(A[s.key]) : '';
+      h += '<label class="amount" for="amt"><span>AED</span><input id="amt" inputmode="numeric" autocomplete="off" placeholder="' + s.ph + '" value="' + val + '"></label><p class="err" id="amtErr" hidden></p>';
+    }
+    h += '<div class="navrow">' + (idx > 0 ? '<button type="button" class="back" id="bk">← Back</button>' : '<span></span>') +
+      (s.type === 'amount' ? '<button type="button" class="btn btn-ink" id="nx">Continue <span class="arr" aria-hidden="true">→</span></button>' : '') + '</div>';
+    stage.innerHTML = h;
+    if ($('bk')) $('bk').addEventListener('click', function () { idx--; render(); });
+    if (s.type === 'choice') {
+      stage.querySelectorAll('.opt').forEach(function (b) { b.addEventListener('click', function () { A[s.key] = b.dataset.v; idx++; render(); }); });
+      (stage.querySelector('.opt.sel') || stage.querySelector('.opt')).focus();
+    } else {
+      var inp = $('amt');
+      inp.addEventListener('input', function () { var n = num(inp.value); if (isFinite(n)) inp.value = fmt(n); });
+      var go = function () {
+        var n = num(inp.value);
+        if (!isFinite(n) || (!s.allowZero && n <= 0)) { var er = $('amtErr'); er.textContent = s.allowZero ? 'Enter an amount, or 0 if you have none.' : 'Enter an amount in dirhams to continue.'; er.hidden = false; inp.focus(); return; }
+        A[s.key] = n; idx++; render();
+      };
+      $('nx').addEventListener('click', go);
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); go(); } });
+      inp.focus();
+    }
+  }
+
+  function ftv(res, price, first) {
+    if (res === 'nonres') return 0.5;
+    if (res === 'national') return first ? (price <= 5e6 ? 0.85 : 0.75) : 0.65;
+    return first ? (price <= 5e6 ? 0.80 : 0.70) : 0.60;
+  }
+  function pv(p, r, y) { r /= 12; var n = y * 12; return p * (1 - Math.pow(1 + r, -n)) / r; }
+  function pmt(p, r, y) { r /= 12; var n = y * 12; return p * r / (1 - Math.pow(1 + r, -n)); }
+
+  function result() {
+    setTop('Your first view', 100);
+    var RATE = 0.0425, YEARS = 25, first = A.first === 'yes';
+    var capFtv = A.price * ftv(A.res, A.price, first);
+    var room = Math.max(0, A.income * 0.5 - A.debts);
+    var capDbr = room > 0 ? pv(room, RATE, YEARS) : 0;
+    var loan = Math.min(capFtv, capDbr), monthly = loan > 0 ? pmt(loan, RATE, YEARS) : 0;
+    var upfront = A.price * 0.04 + loan * 0.0025;
+    var notes = [];
+    if (loan <= 0) notes.push('Your current commitments leave no room under the 50% debt limit banks apply. An advisor can look at settling or restructuring existing loans first.');
+    else if (capDbr < capFtv) notes.push('Your income, not the price, sets the limit here. Clearing a loan or adding a co-borrower could raise it.');
+    else notes.push('You look comfortably within bank limits at this price. Next is matching you with the banks that suit your profile.');
+    if (A.pay === 'self') notes.push('As a business owner, the choice of bank matters more than usual. We know which ones read company income favourably.');
+    if (A.res === 'nonres') notes.push('Fewer banks lend to buyers abroad. We go straight to the ones that do.');
+    if (A.islamic === 'yes') notes.push('Our Islamic finance desk will compare Ijara and Murabaha offers for you.');
+
+    stage.innerHTML =
+      '<h2 id="flowTitle">Here is your first view.</h2>' +
+      '<div class="figs"><div><small>Indicative finance</small><b><i>AED</i>' + fmt(loan) + '</b></div>' +
+      '<div><small>Down payment</small><b><i>AED</i>' + fmt(A.price - loan) + '</b></div>' +
+      '<div class="key"><small>Est. monthly</small><b><i>AED</i>' + fmt(monthly) + '</b></div></div>' +
+      '<ul class="notes">' + notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>' +
+      '<p class="fine">Budget about AED ' + fmt(upfront) + ' on top for the 4% Dubai Land Department fee and mortgage registration; bank and valuation fees vary. Indicative, at 4.25% over 25 years. Your advisor confirms the real figures.</p>' +
+      '<form class="lead" id="leadForm">' +
+        '<p class="full">Send this to an advisor for a full assessment</p>' +
+        '<div class="field"><label for="lName">Full name</label><input id="lName" required autocomplete="name"></div>' +
+        '<div class="field"><label for="lPhone">Mobile</label><input id="lPhone" type="tel" autocomplete="tel" placeholder="+971"></div>' +
+        '<div class="full navrow"><button type="button" class="back" id="bk">← Change answers</button><button class="btn btn-accent" type="submit">Send to an advisor <span class="arr" aria-hidden="true">→</span></button></div>' +
+        '<p class="done full" id="leadDone" hidden>Thank you. Your advisor will call within one working day. <span class="tag">Demo</span></p>' +
+      '</form>';
+    $('bk').addEventListener('click', function () { idx = STEPS.length - 1; render(); });
+    $('leadForm').addEventListener('submit', function (e) { e.preventDefault(); $('leadDone').hidden = false; });
+    $('flowTitle').setAttribute('tabindex', '-1'); $('flowTitle').focus();
+  }
+})();
+</script>
+</body>
+</html>
